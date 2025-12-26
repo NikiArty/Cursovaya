@@ -1,0 +1,2 @@
+g++ -std=c++11 graph.cpp main.cpp -o program.exe && program.exe input.txt
+program input1.txt output1.dot && program input2.txt output2.dot && program input3.txt output3.dot
